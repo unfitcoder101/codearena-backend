@@ -130,7 +130,7 @@ See [`services/ai/`](./server/services/ai/) — `prompt.builder.js`, `llm.client
 
 ---
 
-## Running Locally
+## Running Locally                                
 
 ```bash
 git clone https://github.com/unfitcoder101/codearena-backend
@@ -139,7 +139,7 @@ npm install
 cp .env.example .env
 npm run dev
 ```
-
+                                  
 **Required .env values:**
 ```
 PORT=4000
@@ -168,10 +168,10 @@ module.exports = async (req, res) => {
     return app(req, res);
 };
 ```
-                    
+                                                      
 ---
 
-## What I'd Build Next                   
+## What I'd Build Next                                                 
 
 - WebSocket push for AI analysis instead of polling
 - Move production execution to a self-hosted Docker sandbox on EC2
@@ -182,7 +182,7 @@ module.exports = async (req, res) => {
                    
 ---
                                
-## Author                           
+## Author                                                   
 
 Built by **Harshvardhan Kasliwal**
 [LinkedIn](https://www.linkedin.com/in/harshvardhan-kasliwal-675207229/) · [GitHub](https://github.com/unfitcoder101) · [X](https://x.com/unfitcoder)
